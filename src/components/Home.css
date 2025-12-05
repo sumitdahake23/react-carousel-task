@@ -1,0 +1,155 @@
+/* Custom Button Size for Circular Arrows */
+.custom-btn-size {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+/* Specific Background Colors for Cards (Matching the image) */
+.testimonial-netflix-bg {
+    background-color: #FFF5F5; /* Light Red/Orange */
+}
+.testimonial-google-bg {
+    background-color: #F5FFF5; /* Light Green */
+}
+.testimonial-youtube-bg {
+    background-color: #F5FAFF; /* Light Blue */
+}
+.testimonial-amazon-bg {
+    background-color: #FFF5FF; /* Light Purple */
+}
+
+/* Specific Text Colors for Logos */
+.company-text-netflix {
+    color: #e50914; /* Netflix Red */
+}
+.company-text-google {
+    color: #4285f4; /* Google Blue */
+}
+.company-text-youtube {
+    color: #ff0000; /* YouTube Red */
+}
+.company-text-amazon {
+    color: #ff9900; /* Amazon Orange */
+}
+
+/* Styling for the Quote */
+.testimonial-quote {
+    font-size: 1rem;
+    color: #555;
+}
+
+
+
+/* --- 1. Global Section Styling --- */
+
+/* Optional: Sets a light background for the entire section */
+.testimonial-section {
+    background-color: #f8f9fa; 
+}
+
+/* --- 2. Horizontal Scroll Wrapper and Scrollbar Hiding (CRUCIAL) --- */
+
+.testimonial-scroll-wrapper {
+    /* Enables horizontal layout and scrolling */
+    display: flex;
+    
+    /* Enables scrolling */
+    overflow-x: scroll;
+    
+    /* Hides the scrollbar for a cleaner look */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+    
+    /* Add padding to the scroll container to push the first and last card 
+       into view partially, creating the desired effect. Adjust these values 
+       to control how much of the partial card is visible. */
+    padding-left: 1.5rem; /* Matches Bootstrap's default gutter padding (px-3) */
+    padding-right: 1.5rem;
+    
+    /* Ensures space for the gap between the last card and the container edge */
+    padding-bottom: 24px; 
+}
+
+/* For Webkit browsers (Chrome, Safari) - Hides scrollbar visually */
+.testimonial-scroll-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+/* --- 3. Card Wrapper and Sizing --- */
+
+.testimonial-card-wrapper {
+    /* Prevents the card from shrinking and ensures its fixed width is maintained */
+    flex-shrink: 0; 
+    
+    /* Adds the gap/spacing between cards. This acts like Bootstrap's column gutter (g-4). */
+    margin-right: 1.5rem; /* Matches Bootstrap's g-4/gap-4 spacing */
+}
+
+/* Card base styles */
+.testimonial-card {
+    border-radius: 15px !important; /* Rounded corners */
+}
+
+
+/* --- 4. Custom Button Sizing --- */
+
+/* Ensures the navigation buttons are perfectly circular */
+.custom-btn-size {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+
+/* --- 5. Quote and Text Styling --- */
+
+.testimonial-quote {
+    font-size: 1rem;
+    color: #555;
+    /* Optional: If you want italics like the image */
+    /* font-style: italic; */
+}
+
+
+/* --- 6. Brand Specific Colors (Background & Text) --- */
+
+/* Background Colors */
+.testimonial-netflix-bg {
+    background-color: #FFF5F5; /* Light Red/Orange */
+}
+.testimonial-google-bg {
+    background-color: #F5FFF5; /* Light Green */
+}
+.testimonial-youtube-bg {
+    background-color: #F5FAFF; /* Light Blue */
+}
+.testimonial-amazon-bg {
+    background-color: #FFF5FF; /* Light Purple */
+}
+.testimonial-other-bg {
+    background-color: #f0f0f0; /* Example for any extra card */
+}
+
+/* Text Colors */
+.company-text-netflix {
+    color: #e50914; /* Netflix Red */
+}
+.company-text-google {
+    color: #4285f4; /* Google Blue */
+}
+.company-text-youtube {
+    color: #ff0000; /* YouTube Red */
+}
+.company-text-amazon {
+    color: #ff9900; /* Amazon Orange */
+}
+.company-text-other {
+    color: #444; 
+}
